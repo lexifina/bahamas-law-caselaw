@@ -12,4 +12,4 @@ judgment day (`In-force:`; `In-force-basis:` says where the day comes from).
 - `data/sources.csv` maps each file to the court's page and PDF.
 
 The court's footer reads "Copyright Court of Appeal of the Commonwealth of The Bahamas, All Rights Reserved". This
-repository is private. Lexifina's own arrangement (commit messages, tables) is CC0 1.0.
+repository is published for free, non-commercial public access. Lexifina's own arrangement (commit messages, tables) is CC0 1.0.
